@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delivery Route Optimization</title>
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 20px;
+            color: #2563eb;
+        }
+
+        .nav-btn {
+            text-decoration: none;
+            padding: 10px 20px;
+            background: #2563eb;
+            color: white;
+            border-radius: 6px;
+        }
+
+        .nav-btn:hover {
+            background: #1d4ed8;
+        }
+
+        /* Hero section */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px;
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            color: #64748b;
+        }
+
+        .hero-text a {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 28px;
+            background: #22c55e;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .hero-text a:hover {
+            background: #16a34a;
+        }
+
+        /* Hero image box */
+        .hero-img {
+            width: 400px;
+            height: 250px;
+            background: linear-gradient(135deg, #2563eb, #22c55e);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+        }
+
+        /* Features */
+        .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 60px 80px;
+        }
+
+        .feature {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .feature h3 {
+            margin-bottom: 10px;
+        }
+
+        .feature p {
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">Shortest Route Finder</div>
+    <a href="map.html" class="nav-btn">Find</a>
+</div>
+
+<!-- Hero Section -->
+<div class="hero">
+
+    <div class="hero-text">
+        <h1>Shortest Route Finder</h1>
+        <p>
+            Find the fastest and most efficient routesusing 
+            intelligent map-based optimization.
+        </p>
+
+        <a href="map.html">Get Started</a>
+    </div>
+
+    <div class="hero-img">
+        Map Preview
+    </div>
+
+</div>
+
+<!-- Features -->
+<div class="features">
+
+    <div class="feature">
+        <h3> Fast Routing</h3>
+        <p>Instant shortest path calculation.</p>
+    </div>
+
+    <div class="feature">
+        <h3> Easy Navigation</h3>
+        <p>Simple and intuitive interface.</p>
+    </div>
+
+    <div class="feature">
+        <h3> Real Map</h3>
+        <p>Powered by Google Maps integration.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
